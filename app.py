@@ -18,16 +18,24 @@ header_styles = """
 <style>
 .brand > .pdi-wordmark {
     display: inline-flex;
-    align-items: baseline;
+    align-items: center;
     flex-shrink: 0;
-    font-size: 32px;
-    letter-spacing: -0.06em;
-    white-space: nowrap;
+    padding-right: 16px;
+    border-right: 1px solid #ffffff55;
 }
-.brand .pdi-wordmark > span {
-    display: inline;
-    font-size: inherit;
-    line-height: inherit;
+.brand > .pdi-wordmark::before {
+    content: "";
+    width: 46px;
+    height: 46px;
+    border-radius: 4px;
+    background: white url("https://decommission.net/wp-content/uploads/2023/08/pdi_logo.jpg")
+        center / contain no-repeat;
+}
+.brand > .pdi-wordmark {
+    font-size: 0;
+}
+.brand > .pdi-wordmark > span {
+    display: none;
 }
 @media (max-width: 760px) {
     .topbar {
